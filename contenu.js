@@ -5,14 +5,13 @@ const SITE = {
   nom: "Eutou Mame Thieyga Gueye",
   bio: "La grande famille de Mame Thieyga Gueye, la racine, et de ses petits-fils.",
 
-  /* Vide = les photos et vidéos sont dans le même dépôt GitHub que le site */
   dossier: "",
 
-  
+ 
   posts: [
     { type: "photo", fichier: "WhatsApp Image 2026-12-25 at 10.54.09.jpeg",
       titre: "Ziar ci biir — Eute bi",
-      description: "Rendez-vous de tous les lundis.ziaaarr.",
+      description: "Rendez-vous de tous les lundis. Ziaarrr.",
       date: "" },
     { type: "photo", fichier: "WhatsApp Image 2026-12-25 at 10.54.43.jpeg",
       titre: "Fatalikou Sargal",
@@ -42,17 +41,14 @@ const SITE = {
       titre: "Carte de membre",
       description: "Modèle de la carte de membre : « Ligueye Diamou Yalla ».",
       date: "" },
-   
+    { type: "photo", fichier: "WhatsApp Image 2026-12-25 at 11.13.28 (1).jpeg",
+      titre: "Notre communauté",
+      description: "Écoutez nos émissions, suivez nos programmes, partagez nos publications et rejoignez notre communauté. Votre voix, notre engagement !",
+      date: "" },
     { type: "photo", fichier: "WhatsApp Image 2026-12-25 at 11.13.28.jpeg",
       titre: "Carte de membre — 2e génération",
       description: "Adja Alima Diop, petite-fille de Marie Gueye Thieyga. 2e génération.",
       date: "" },
-
-      { type: "photo", fichier: "WhatsApp Image 2026-12-25 at 11.13.28 (1).jpeg",
-      titre: "Notre communauté",
-      description: "Écoutez nos émissions, suivez nos programmes, partagez nos publications et rejoignez notre communauté. Votre voix, notre engagement !",
-      date: "" },
-     
     { type: "video", fichier: "WhatsApp Video 2026-12-25 at 10.54.09.mp4", titre: "", description: "", date: "" },
     { type: "video", fichier: "WhatsApp Video 2026-12-25 at 11.14.55.mp4", titre: "", description: "", date: "" }
   ]
