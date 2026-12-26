@@ -1,28 +1,22 @@
 /* =====================================================================
-   C'EST LE SEUL FICHIER À MODIFIER pour changer le contenu du site.
-   Changez les textes entre guillemets. Ne touchez pas aux virgules,
-   aux accolades { } ni aux crochets [ ].
+   
    ===================================================================== */
 const SITE = {
-  nom: "Eutou Mame Thiayga Gueye",
-  bio: "La grande famille de Mame Thiayga Gueye, la racine, et de ses petits-fils.",
+  nom: "Eutou Mame Thieyga Gueye",
+  bio: "La grande famille de Mame Thieyga Gueye, la racine, et de ses petits-fils.",
 
   /* Vide = les photos et vidéos sont dans le même dépôt GitHub que le site */
   dossier: "",
 
-  /* type : "photo" ou "video"
-     fichier : le nom exact du fichier
-     titre : le titre affiché au-dessus du texte
-     description : le texte affiché (peut rester vide)
-     date : facultatif, au format "2026-12-13" */
+  
   posts: [
     { type: "photo", fichier: "WhatsApp Image 2026-12-25 at 10.54.09.jpeg",
       titre: "Ziar ci biir — Eute bi",
-      description: "Rendez-vous de tous les lundis. Sur la photo, un groupe de femmes de la communauté en tenues colorées.",
+      description: "Rendez-vous de tous les lundis.ziaaarr.",
       date: "" },
     { type: "photo", fichier: "WhatsApp Image 2026-12-25 at 10.54.43.jpeg",
       titre: "Fatalikou Sargal",
-      description: "Émission de tous les mardis, à partir de 11 h, avec Alou Diop. Écoutez, partagez et profitez de votre émission !",
+      description: "Émission de tous les mardis, à partir de 11 h, avec Alou Diop. Écoutez et profitez de votre émission !",
       date: "" },
     { type: "photo", fichier: "WhatsApp Image 2026-12-25 at 10.55.18.jpeg",
       titre: "Espace Jeunes",
@@ -48,14 +42,17 @@ const SITE = {
       titre: "Carte de membre",
       description: "Modèle de la carte de membre : « Ligueye Diamou Yalla ».",
       date: "" },
-    { type: "photo", fichier: "WhatsApp Image 2026-12-25 at 11.13.28 (1).jpeg",
-      titre: "Notre communauté",
-      description: "Écoutez nos émissions, suivez nos programmes, partagez nos publications et rejoignez notre communauté. Votre voix, notre engagement !",
-      date: "" },
+   
     { type: "photo", fichier: "WhatsApp Image 2026-12-25 at 11.13.28.jpeg",
       titre: "Carte de membre — 2e génération",
       description: "Adja Alima Diop, petite-fille de Marie Gueye Thieyga. 2e génération.",
       date: "" },
+
+      { type: "photo", fichier: "WhatsApp Image 2026-12-25 at 11.13.28 (1).jpeg",
+      titre: "Notre communauté",
+      description: "Écoutez nos émissions, suivez nos programmes, partagez nos publications et rejoignez notre communauté. Votre voix, notre engagement !",
+      date: "" },
+     
     { type: "video", fichier: "WhatsApp Video 2026-12-25 at 10.54.09.mp4", titre: "", description: "", date: "" },
     { type: "video", fichier: "WhatsApp Video 2026-12-25 at 11.14.55.mp4", titre: "", description: "", date: "" }
   ]
