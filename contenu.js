@@ -3,8 +3,8 @@
    Ouvrez-le avec le Bloc-notes, changez les textes entre guillemets.
    ===================================================================== */
 const SITE = {
-  nom: "Eutou Mame Thiayga Gaye",
-  bio: "La grande famille de Mame Thiayga Gaye, la racine, et de ses petits-fils.",
+  nom: "Eutou Mame Thiayga Gueye",
+  bio: "La grande famille de Mame Thiayga Gueye, la racine, et de ses petits-fils.",
 
   /* Où se trouvent vos photos et vidéos.
      • Dans le dossier du site :  "media/"
